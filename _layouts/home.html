@@ -108,7 +108,7 @@ layout: base
     <a class="content-feature__cta" href="{{ '/videos/' | relative_url }}">動画・記事ライブラリを見る <span aria-hidden="true">→</span></a>
   </section>
 
-  <section class="external-links-card" aria-labelledby="external-links-title"><div><p class="section-kicker">外部メディア</p><h2 id="external-links-title">公式アカウント</h2></div><div class="external-link-grid">{% for link in home.sns limit:3 %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><strong>{{ link.title }}</strong><span>{{ link.description }}</span><span class="sr-only">（外部サイト）</span></a>{% endfor %}</div></section>
+  <section class="external-links-card" aria-labelledby="external-links-title"><div><p class="section-kicker">外部メディア</p><h2 id="external-links-title">公式アカウント</h2></div><div class="external-link-grid">{% for link in home.sns limit:3 %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><strong>{{ link.title }}</strong><span>{{ link.description }}</span><span class="sr-only">（外部サイト）</span></a>{% endfor %}</div><p class="home-section-more"><a href="{{ '/sns-links/' | relative_url }}">SNSリンク集と最近の動画・記事を見る</a></p></section>
 
   <section class="home-section" aria-labelledby="home-policy-title">
     <div class="home-section-heading"><h2 id="home-policy-title">現場の経験と、一次資料をもとに</h2><p>作業環境測定の実務経験をベースに、測定・ばく露評価・化学物質管理を分かりやすく整理しています。</p></div>

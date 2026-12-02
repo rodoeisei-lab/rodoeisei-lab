@@ -22,7 +22,7 @@ permalink: /videos/
     <div class="library-section-heading">
       <p class="section-kicker">新しい順</p>
       <h2 id="latest-library-title">新着テーマ</h2>
-      <p>新しく追加したテーマから3件を表示しています。</p>
+      <p>公開日の新しいテーマから3件を紹介します。</p>
     </div>
     <div class="library-grid">
       {% for item in library limit:3 %}{% include content-library-card.html item=item %}{% endfor %}
@@ -41,6 +41,7 @@ permalink: /videos/
         <option value="">すべて</option>
         <option value="作業環境測定">作業環境測定</option>
         <option value="分析">分析</option>
+        <option value="化学物質管理">化学物質管理</option>
         <option value="個人ばく露測定">個人ばく露測定</option>
         <option value="局所排気装置">局所排気装置</option>
         <option value="資格・キャリア">資格・キャリア</option>
@@ -106,7 +107,17 @@ permalink: /videos/
     <p class="library-filter-empty" data-library-empty hidden>条件に一致するテーマがありません。条件を減らして再度お試しください。</p>
   </section>
 
-  <section class="library-all-links" aria-labelledby="library-all-title"><h2 id="library-all-title">媒体ごとの一覧を見る</h2><div><a href="https://www.youtube.com/channel/UCT2gRzcZrwl8W64LOGUb3cw" target="_blank" rel="noopener noreferrer">YouTubeチャンネルをすべて見る<span class="sr-only">（外部サイト）</span></a><a href="https://note.com/eisei_ai_channel" target="_blank" rel="noopener noreferrer">noteの記事をすべて見る<span class="sr-only">（外部サイト）</span></a><a href="{{ '/guides/' | relative_url }}">サイトの解説一覧を見る</a></div></section>
+  <section class="library-all-links" aria-labelledby="library-all-title">
+    <h2 id="library-all-title">媒体ごとの一覧を見る</h2>
+    <div>
+      {% for link in site.data.home.sns %}
+      {% unless link.title == 'X' %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.title }}の{{ link.action }}<span class="sr-only">（外部サイト）</span></a>
+      {% endunless %}
+      {% endfor %}
+      <a href="{{ '/guides/' | relative_url }}">サイトの解説一覧を見る</a>
+    </div>
+  </section>
 
   <aside class="library-caution"><h2>一次情報の確認について</h2><p>YouTubeとnoteは理解を助ける関連教材です。法令・制度は改正されるため、実務上の判断では厚生労働省、e-Gov法令検索、告示・通達などの最新の一次情報を確認してください。</p></aside>
 </div>
