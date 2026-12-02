@@ -34,6 +34,9 @@ next_actions:
   - 現場で使用量、作業時間、加熱・噴霧、換気、皮膚接触の有無を確認する
   - 不明な成分・含有率・更新情報は供給者に確認し、対象物質検索と現行法令へ照合する
 related_links:
+  - title: SDS改訂版を受け取ったときの手順
+    url: /guides/sds-revision-checklist/
+    group: next
   - title: 職場の化学物質管理とは？SDS確認から対策・見直しまで
     url: /guides/chemical-management-basics/
     group: next

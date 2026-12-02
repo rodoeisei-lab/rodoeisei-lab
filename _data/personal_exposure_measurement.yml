@@ -16,17 +16,20 @@
   description: 対象物質、人数、測定時間、採取・分析方法の設計を整理します。
   status: wip
   section: 測定設計
-- title: 八時間測定・短時間測定と時間荷重平均
-  description: 測定時間と時間荷重平均の基本を解説します。
-  status: wip
+- title: 8時間TWAと短時間ばく露
+  description: 測定時間と時間加重平均、評価時の単位や未測定時間の扱いを解説します。
+  status: published
+  url: /guides/twa-short-term-exposure/
   section: 評価
-- title: C測定・D測定とは？個人サンプリング法を解説
-  description: 作業環境測定として行うC測定・D測定の位置づけを整理します。
-  status: wip
-  section: 作業環境測定
-- title: 確認測定と濃度基準値の考え方
-  description: 確認測定が必要となる考え方と評価指標を整理します。
-  status: wip
+- title: C・D測定と個人ばく露測定｜依頼前の確認項目
+  description: 測定で判断したいことから、必要な作業情報と委託前の確認事項を整理します。
+  status: published
+  url: /guides/personal-sampling-vs-exposure-request/
+  section: 測定の依頼
+- title: 確認測定はいつ必要？濃度基準値・対象者・実施頻度の判断手順
+  description: 確認測定を行う判断、対象者の選定、結果を踏まえた対策を整理します。
+  status: published
+  url: /guides/confirmation-measurement/
   section: 濃度基準値
 - title: 改善困難な第三管理区分と個人ばく露測定
   description: 改善困難な作業場に関する測定と措置を整理します。

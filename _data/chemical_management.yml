@@ -8,6 +8,11 @@
   status: published
   url: /guides/sds-reading/
   section: 把握・確認
+- title: SDS改訂時の対応とリスクアセスメント
+  description: 新旧版を比べ、変更点を自社の作業・対策・周知に反映する手順を整理します。
+  status: published
+  url: /guides/sds-revision-checklist/
+  section: 見直し
 - title: 化学物質のリスクアセスメントとは？実施手順を解説
   description: 危険性と健康有害性を見積もり、対策につなげる手順を整理します。
   status: published

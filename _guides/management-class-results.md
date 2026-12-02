@@ -33,6 +33,9 @@ tags:
 - 作業環境測定
 - 管理区分の報告書を読む
 related_links:
+- title: 今回の報告書を前回と照合する
+  url: /guides/measurement-report-comparison/
+  group: next
 - title: 測定の全体像
   url: /guides/work-env-measurement-intro/
   group: previous
