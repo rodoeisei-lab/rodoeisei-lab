@@ -1,3 +1,149 @@
+- slug: solid-sorbent-breakthrough-short
+  title: "固体捕集管の破過｜後層の結果の読み方"
+  category: 作業環境測定
+  summary: 固体捕集管の後層にも成分が検出されたとき、何を確認するかを短い動画で振り返ります。
+  published_at: 2026-12-02
+  purposes: [practice, qualification]
+  level: intermediate
+  estimated_minutes:
+    youtube: 1
+  recommended_format: youtube
+  keywords: [固体捕集管, 破過, 後層, サンプリング]
+  site:
+    url: /guides/work-environment-measurement-sampling/
+    label: 捕集方法の解説を読む
+  youtube_id: M4UEKLJONmk
+
+- slug: first-class-health-supervisor-study-past-paper
+  title: "第一種衛生管理者試験｜公表問題を1回分解く勉強法"
+  category: 資格・キャリア
+  summary: 公表問題を1回分解き、出題範囲ごとに採点して復習の優先順位を決める方法を学べます。
+  published_at: 2026-11-29
+  purposes: [qualification]
+  level: beginner
+  estimated_minutes:
+    youtube: 11
+  recommended_format: youtube
+  keywords: [第一種衛生管理者, 衛生管理者, 公表問題, 過去問, 試験]
+  site:
+    url: /past-exams/
+    label: 公式公表問題を探す
+  youtube_id: EBP6aWV0hhM
+  note:
+    url: https://note.com/eisei_ai_channel/n/n62c32d13524c
+    label: noteで読む
+
+- slug: chemical-glove-permeation-short
+  title: "化学防護手袋｜透過と浸透の違い"
+  category: 化学物質管理
+  summary: 化学物質が手袋の材料を通る透過と、穴やすき間を通る浸透の違いを確認します。
+  published_at: 2026-11-26
+  purposes: [overview, practice]
+  level: beginner
+  estimated_minutes:
+    youtube: 1
+  recommended_format: youtube
+  keywords: [化学防護手袋, 保護具, 透過, 浸透]
+  site:
+    url: /guides/skin-hazard-chemicals-protective-gloves/
+    label: 化学防護手袋の解説を読む
+  youtube_id: ta0S9M0ifgY
+
+- slug: work-environment-measurer-exam-design-sampling
+  title: "作業環境測定士試験｜デザイン・サンプリングの練習問題"
+  category: 資格・キャリア
+  summary: 過去3回の出題テーマを概観し、デザイン・サンプリングを練習問題で復習します。
+  published_at: 2026-11-22
+  purposes: [qualification]
+  level: intermediate
+  estimated_minutes:
+    youtube: 32
+  recommended_format: youtube
+  keywords: [作業環境測定士試験, デザイン, サンプリング, 過去問, 練習問題]
+  site:
+    url: /guides/work-environment-measurement-design-sampling/
+    label: 測定計画の基礎を読む
+  youtube_id: Eq1Ig9iuxR0
+  note:
+    url: https://note.com/eisei_ai_channel/n/n663f3be9668f
+    label: noteで読む
+
+- slug: work-environment-measurer-exam-regulations
+  title: "作業環境測定士試験｜労働衛生関係法令の復習"
+  category: 資格・キャリア
+  summary: 労働衛生関係法令の出題を振り返り、図解と問題で理解を確かめます。
+  published_at: 2026-11-19
+  purposes: [qualification]
+  level: intermediate
+  estimated_minutes:
+    youtube: 30
+  recommended_format: youtube
+  keywords: [作業環境測定士試験, 労働衛生関係法令, 過去問, 練習問題]
+  site:
+    url: /past-exams/
+    label: 公式公表問題を探す
+  youtube_id: znVN4z_9PYg
+  note:
+    url: https://note.com/eisei_ai_channel/n/ndba342730b37
+    label: noteで読む
+
+- slug: work-environment-measurer-exam-occupational-health
+  title: "作業環境測定士試験｜労働衛生一般の復習"
+  category: 資格・キャリア
+  summary: 労働衛生一般の出題を振り返り、図解と問題で理解を確かめます。
+  published_at: 2026-11-14
+  purposes: [qualification]
+  level: intermediate
+  estimated_minutes:
+    youtube: 34
+  recommended_format: youtube
+  keywords: [作業環境測定士試験, 労働衛生一般, 過去問, 練習問題]
+  site:
+    url: /past-exams/
+    label: 公式公表問題を探す
+  youtube_id: yVGKDdwCNzM
+  note:
+    url: https://note.com/eisei_ai_channel/n/n5e1ddb05b686
+    label: noteで読む
+
+- slug: work-environment-measurement-purpose-and-exam
+  title: "作業環境測定とは？測る目的と測定士試験"
+  category: 作業環境測定
+  summary: 作業環境測定の目的と法令の関係を押さえ、測定士試験の学習につなげます。
+  published_at: 2026-11-13
+  purposes: [overview, qualification]
+  level: beginner
+  estimated_minutes:
+    youtube: 12
+  recommended_format: youtube
+  keywords: [作業環境測定, 測定の目的, 法令, 作業環境測定士試験]
+  site:
+    url: /guides/work-env-measurement-intro/
+    label: 作業環境測定の入門記事を読む
+  youtube_id: BAdP3r0x99M
+  note:
+    url: https://note.com/eisei_ai_channel/n/n954b149965dd
+    label: noteで読む
+
+- slug: cobalt-evaluation-and-report
+  title: "コバルトの作業環境測定｜評価から結果報告まで"
+  category: 作業環境測定
+  summary: コバルトを題材に、分析で得た濃度を評価し、報告書にまとめる流れを確認します。
+  published_at: 2026-11-11
+  purposes: [practice, qualification]
+  level: intermediate
+  estimated_minutes:
+    youtube: 10
+  recommended_format: youtube
+  keywords: [コバルト, 作業環境測定, 報告書, 管理区分, 評価]
+  site:
+    url: /guides/measurement-report-comparison/
+    label: 報告書の前回比較を読む
+  youtube_id: jaChlnjDp_E
+  note:
+    url: https://note.com/eisei_ai_channel/n/nfb9536ddda51
+    label: noteで読む
+
 - slug: work-environment-analysis-basics
   title: 作業環境測定の分析とは？検量線・定量・精度管理までの全体像
   category: 分析

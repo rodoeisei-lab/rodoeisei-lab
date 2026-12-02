@@ -2,9 +2,65 @@ channel:
   name: 労働衛生×AIラボ
   url: https://www.youtube.com/channel/UCT2gRzcZrwl8W64LOGUb3cw
   feed_url: https://www.youtube.com/feeds/videos.xml?channel_id=UCT2gRzcZrwl8W64LOGUb3cw
-  checked_at: 2026-09-03
+  checked_at: 2026-12-02
 
 videos:
+  - id: M4UEKLJONmk
+    title: "固体捕集管の破過（はか）｜後層でも成分が出たら？【現場で学ぶ労働衛生 第17話】"
+    url: https://www.youtube.com/shorts/M4UEKLJONmk
+    published_at: 2026-12-02
+    format: short
+    topic: 作業環境測定
+    description: 固体捕集管の後層にも成分が検出されたとき、何を確認するかを短い動画で振り返ります。
+  - id: EBP6aWV0hhM
+    title: "第一種衛生管理者試験｜公表問題を1回分解く勉強法と合格基準"
+    url: https://www.youtube.com/watch?v=EBP6aWV0hhM
+    published_at: 2026-11-29
+    format: long
+    topic: 資格・キャリア
+    description: 公表問題を1回分解き、出題範囲ごとに採点して復習の優先順位を決める方法を学べます。
+  - id: ta0S9M0ifgY
+    title: "化学防護手袋｜穴がなくても薬品は通る？ 透過と浸透の違い【現場で学ぶ労働衛生】"
+    url: https://www.youtube.com/shorts/ta0S9M0ifgY
+    published_at: 2026-11-26
+    format: short
+    topic: 化学物質管理
+    description: 化学物質が手袋の材料を通る透過と、穴やすき間を通る浸透の違いを確認します。
+  - id: Eq1Ig9iuxR0
+    title: "作業環境測定士試験｜デザイン・サンプリング 過去3回の出題テーマと練習20問【現場で学ぶ労働衛生 第17話】"
+    url: https://www.youtube.com/watch?v=Eq1Ig9iuxR0
+    published_at: 2026-11-21
+    format: long
+    topic: 資格・キャリア
+    description: 過去3回の出題テーマを概観し、デザイン・サンプリングを練習問題で復習します。
+  - id: znVN4z_9PYg
+    title: "作業環境測定士試験｜労働衛生関係法令 過去問3回分・全20問を図解【現場で学ぶ労働衛生 第16話】"
+    url: https://www.youtube.com/watch?v=znVN4z_9PYg
+    published_at: 2026-11-19
+    format: long
+    topic: 資格・キャリア
+    description: 労働衛生関係法令の出題を振り返り、図解と問題で理解を確かめます。
+  - id: yVGKDdwCNzM
+    title: "作業環境測定士試験｜労働衛生一般 過去問3回分・全20問を図解【現場で学ぶ労働衛生 第15話】"
+    url: https://www.youtube.com/watch?v=yVGKDdwCNzM
+    published_at: 2026-11-14
+    format: long
+    topic: 資格・キャリア
+    description: 労働衛生一般の出題を振り返り、図解と問題で理解を確かめます。
+  - id: BAdP3r0x99M
+    title: "作業環境測定ってそもそも何？｜測定の目的・法令・測定士試験「現場で学ぶ労働衛生」第14話"
+    url: https://www.youtube.com/watch?v=BAdP3r0x99M
+    published_at: 2026-11-13
+    format: long
+    topic: 作業環境測定
+    description: 作業環境測定の目的と法令の関係を押さえ、測定士試験の学習につなげます。
+  - id: jaChlnjDp_E
+    title: "作業環境測定の報告書はどう作る？｜コバルトの評価と結果報告「現場で学ぶ労働衛生」第13話"
+    url: https://www.youtube.com/watch?v=jaChlnjDp_E
+    published_at: 2026-11-11
+    format: long
+    topic: 作業環境測定
+    description: コバルトを題材に、分析で得た濃度を評価し、報告書にまとめる流れを確認します。
   - id: IbW6ujjJkOI
     title: 作業環境測定のサンプリングとは？捕集方法を基礎から解説
     url: https://www.youtube.com/watch?v=IbW6ujjJkOI

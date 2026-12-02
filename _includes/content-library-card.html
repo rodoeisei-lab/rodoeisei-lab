@@ -36,7 +36,7 @@
     <p>{{ item.summary }}</p>
     <div class="library-card__availability" aria-label="利用できる媒体">
       {% if item.site.url %}<span>サイト</span>{% endif %}
-      {% if youtube_video %}<span>YouTube</span>{% endif %}
+      {% if youtube_video %}<span>{% if youtube_video.format == 'short' %}YouTube Shorts{% else %}YouTube{% endif %}</span>{% endif %}
       {% if item.note.url %}<span>note</span>{% endif %}
       {% if recommended_minutes %}<span>目安 {{ recommended_minutes }}分</span>{% endif %}
     </div>

@@ -159,18 +159,17 @@ notice:
   url: https://github.com/rodoeisei-lab/rodoeisei-lab/issues
 sns:
   - title: YouTube
-    description: 図解と音声で、労働衛生の全体像や実務の要点を解説。
-    url: https://youtube.com/channel/UCT2gRzcZrwl8W64LOGUb3cw
+    description: 作業環境測定の解説動画、資格試験の復習、短い確認問題を見られます。
+    url: https://www.youtube.com/channel/UCT2gRzcZrwl8W64LOGUb3cw
     icon: ▶
+    action: チャンネルを見る
   - title: X
-    description: 新着動画、記事更新、法改正などのお知らせ。
-    url: https://x.com/rodoeiseiai?s=21
+    description: 新着動画やサイト記事のお知らせを確認できます。
+    url: https://x.com/rodoeiseiai
     icon: X
+    action: 投稿を見る
   - title: note
-    description: 動画と同じテーマを、文章で順番に読み進められる解説。
-    url: https://note.com/eisei_ai_channel
+    description: 動画に関連する図解、解説、試験対策の練習問題を読めます。
+    url: https://note.com/eisei_ai_channel/all
     icon: n
-  - title: GitHub Issues
-    description: 質問・改善提案はこちら。
-    url: https://github.com/rodoeisei-lab/rodoeisei-lab/issues
-    icon: 💬
+    action: 記事一覧を見る
