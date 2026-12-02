@@ -87,7 +87,7 @@ fs.mkdirSync(out, { recursive:true });
     assert.equal(await page.locator('#menuBtn').evaluate(el => el === document.activeElement),true);
     await page.locator('#menuBtn').click();
     await page.setViewportSize({width:1280,height:900});
-    assert.equal(await page.locator('body').evaluate(el => el.classList.contains('nav-open')),false);
+    await page.waitForFunction(() => !document.body.classList.contains('nav-open'));
     stats.functions.push('Menu focus, trap, Escape, resize');
 
     await go('/guides/');
