@@ -31,6 +31,9 @@ next_actions:
   - 対象作業・対象者の選定根拠と作業記録様式を決める
   - 2026年10月1日以降の法令上の測定では実施者の登録区分を確認する
 related_links:
+  - title: C・D測定と個人ばく露測定の依頼前チェック
+    url: /guides/personal-sampling-vs-exposure-request/
+    group: next
   - title: 個人ばく露測定カテゴリ
     url: /personal-exposure-measurement/
     group: next

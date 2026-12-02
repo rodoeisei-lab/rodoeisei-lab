@@ -80,6 +80,10 @@ TITLE_LINES = {
         "許容濃度の違い",
         "何と比較する数値か",
     ],
+    "measurement-report-comparison": [
+        "測定報告書を前回と比べる",
+        "条件・数値・改善記録の確認",
+    ],
     "occupational-health-consultant-basics": [
         "労働衛生コンサルタントとは？",
         "試験・受験資格・登録の全体像",
@@ -106,6 +110,11 @@ TITLE_LINES = {
         "A・B測定の代わりに",
         "なる？",
     ],
+    "personal-sampling-vs-exposure-request": [
+        "C・D測定と",
+        "個人ばく露測定の違い",
+        "依頼前に決めること",
+    ],
     "risk-assessment-review": [
         "リスクアセスメントは、",
         "毎年見直す",
@@ -123,6 +132,10 @@ TITLE_LINES = {
     "sds-reading": [
         "SDSの読み方",
         "実務で確認したい項目",
+    ],
+    "sds-revision-checklist": [
+        "SDSが改訂されたら？",
+        "変更確認とリスクアセスメント",
     ],
     "skin-hazard-chemicals-protective-gloves": [
         "皮膚等障害化学物質等とは？",
