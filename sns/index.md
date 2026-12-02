@@ -6,7 +6,7 @@ lead: 動画で学ぶならYouTube、図解や練習問題を読むならnote。
 permalink: /sns-links/
 ---
 
-{% assign recent_media = site.data.content_library | where_exp: "item", "item.youtube_id or item.note" | sort: "published_at" | reverse %}
+{% assign recent_media = site.data.content_library | sort: "published_at" | reverse %}
 <div class="sns-collection">
   <section aria-labelledby="social-accounts">
     <h2 id="social-accounts">公式アカウント</h2>
@@ -24,8 +24,13 @@ permalink: /sns-links/
   <section aria-labelledby="recent-social-media">
     <h2 id="recent-social-media">最近の動画・note記事</h2>
     <div class="library-grid">
-      {% for item in recent_media limit:2 %}
-      {% include content-library-card.html item=item %}
+      {% assign shown_media = 0 %}
+      {% for item in recent_media %}
+        {% if item.youtube_id or item.note.url %}
+          {% include content-library-card.html item=item %}
+          {% assign shown_media = shown_media | plus: 1 %}
+          {% if shown_media == 2 %}{% break %}{% endif %}
+        {% endif %}
       {% endfor %}
     </div>
     <p><a class="btn-step" href="{{ '/videos/' | relative_url }}">動画・記事を分野や媒体から探す</a></p>
