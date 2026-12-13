@@ -4,7 +4,7 @@ description: 作業環境測定士、オキュペイショナルハイジニス�
 eyebrow: 資格・キャリア
 lead: 「どの資格を取るか」だけでなく、「どの専門性を伸ばしたいか」から次の学びを選ぶための入口です。
 permalink: /licenses/
-updated_at: 2026-09-03
+updated_at: 2026-12-13
 ---
 
 <div class="guides-hub">
@@ -26,6 +26,7 @@ updated_at: 2026-09-03
         <h3>作業環境測定士</h3>
         <p>作業環境測定法に基づき、作業環境測定のデザイン、サンプリング、分析などを担う専門資格です。</p>
         <p><a href="{{ '/work-environment-measurement/' | relative_url }}">作業環境測定を学ぶ →</a></p>
+        <p><a class="link-action" href="{{ '/measurement-practice/' | relative_url }}">作業環境測定士の演習・模試へ →</a></p>
         <p><a href="{{ '/past-exams/' | relative_url }}">公式過去問へ →</a></p>
       </article>
 
