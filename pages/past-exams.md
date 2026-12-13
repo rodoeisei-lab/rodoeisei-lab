@@ -5,13 +5,13 @@ permalink: /past-exams/
 description: 作業環境測定士、衛生管理者、労働衛生コンサルタントの公表試験問題を、公式ページから確認できるリンク集です。
 eyebrow: 資格対策
 lead: 受験する資格を選び、公式の問題・正答へ進めます。
-updated_at: 2026-08-28
+updated_at: 2026-12-13
 ---
 
 <div class="card">
   <h2>最新の公式過去問を選ぶ</h2>
   <p>安全衛生技術試験協会が公開している、現在の最新の公表試験問題を資格別に案内します。</p>
-  <p><small>最新分の確認：{{ page.updated_at | date: "%Y年%-m月%-d日" }}</small></p>
+  <p><small>公式問題の掲載内容の確認日　2026年8月28日</small></p>
 </div>
 
 <div class="cards">
@@ -36,6 +36,12 @@ updated_at: 2026-08-28
     <a class="link-action" href="https://www.exam.or.jp/cskohyo/" target="_blank" rel="noopener noreferrer">公式の最新公表試験問題を開く ↗</a>
   </article>
 </div>
+
+<section class="card">
+  <h2>作業環境測定士の問題を解く</h2>
+  <p>労働衛生ラボの独自問題で、第一種・第二種の全9科目を練習できます。解答後に途中式や解説を確認できます。</p>
+  <a class="link-action" href="{{ '/measurement-practice/' | relative_url }}">通常演習・本番形式模試を開く →</a>
+</section>
 
 ## 過去問の使い方
 

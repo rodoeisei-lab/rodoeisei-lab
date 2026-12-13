@@ -190,6 +190,8 @@
   tools:
   - title: 公式過去問
     url: /past-exams/
+  - title: 作業環境測定士の演習・模試
+    url: /measurement-practice/
 - id: ai
   title: AI活用
   hub: /ai-use/
