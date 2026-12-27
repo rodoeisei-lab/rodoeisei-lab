@@ -9,6 +9,7 @@ updated_at: 2026-10-01
 
 <div class="topic-hub">
   <section class="topic-hub__intro"><h2>最初は「作業環境測定の全体像」から</h2><p>初めて測定に関わる方は、下の作業環境測定ルートを上から順に。経験のある方は、知りたいテーマの途中から読めます。</p><p><a href="{{ '/guides/work-env-measurement-intro/' | relative_url }}">入門記事を読む →</a> ／ <a href="{{ '/reading-list/' | relative_url }}">保存した記事・最近読んだ記事を見る</a></p></section>
+  <p class="card-link"><a href="{{ '/atlas/' | relative_url }}">3D図鑑で測定・分析機器など10種類の仕組みを見る →</a></p>
   <nav class="roadmap-index" aria-label="学習テーマ">{% for path in site.data.learning_paths %}<a href="#path-{{ path.id }}">{{ path.title }}</a>{% endfor %}</nav>
   {% for path in site.data.learning_paths %}
   <section class="topic-hub__section" aria-labelledby="path-{{ path.id }}">

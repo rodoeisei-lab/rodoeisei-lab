@@ -22,6 +22,7 @@ layout: base
     <div class="home-section-heading"><h2 id="home-start-title">初めての方は、この順で</h2><p>測定の目的を知り、計画・採取・評価をひとつの流れで学べます。</p></div>
     {% assign start_path = site.data.learning_paths | where: 'id', 'measurement' | first %}
     {% include learning-path.html path=start_path %}
+  <p class="home-section-more"><a href="{{ '/atlas/' | relative_url }}">3D図鑑で測定・分析機器など10種類の仕組みを見る →</a></p>
     <p class="home-section-more"><a href="{{ '/learn/' | relative_url }}">テーマ別の学習ロードマップを見る →</a></p>
   </section>
 
